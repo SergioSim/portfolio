@@ -161,7 +161,7 @@ return [
     */
 
     'features' => [
-        Features::registration(),
+        // Features::registration(),  // Disabled until user accounts are needed.
         Features::resetPasswords(),
         Features::emailVerification(),
         Features::twoFactorAuthentication([
